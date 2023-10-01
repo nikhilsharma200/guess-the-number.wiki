@@ -1,1 +1,1 @@
-Welcome to the guess-the-number wiki!
+# Guess The Number Doc
